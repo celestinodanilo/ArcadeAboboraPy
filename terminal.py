@@ -1,6 +1,6 @@
 # Versão de terminal (aula 1). Não precisa da Arcade nem das imagens.
 
-from ArcadeAboboraPy.mundo import Mundo
+from mundo import Mundo
 
 
 def executar():

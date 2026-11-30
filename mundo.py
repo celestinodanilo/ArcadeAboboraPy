@@ -3,7 +3,7 @@
 
 import random
 
-from ArcadeAboboraPy.config import MAPA_TILES, ICONE_JOGADOR
+from config import MAPA_TILES, ICONE_JOGADOR
 
 
 class Mundo:
